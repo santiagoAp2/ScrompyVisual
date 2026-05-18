@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScrompyVisual - Servicios Visuales</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#eef8ff;
+            color:#333;
+        }
+
+        header{
+            background:linear-gradient(90deg,#4facfe,#00c6fb);
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        nav{
+            background:#0077b6;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:yellow;
+        }
+
+        .hero{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:40px;
+            padding:50px;
+            flex-wrap:wrap;
+        }
+
+        .hero img{
+            width:500px;
+            max-width:100%;
+            border-radius:20px;
+            box-shadow:0 0 15px rgba(0,0,0,0.2);
+        }
+
+        .hero-texto{
+            max-width:500px;
+        }
+
+        .hero-texto h2{
+            color:#0077b6;
+            margin-bottom:20px;
+            font-size:40px;
+        }
+
+        .hero-texto p{
+            margin-bottom:20px;
+            line-height:1.6;
+        }
+
+        .hero-texto a{
+            display:inline-block;
+            margin:8px 10px 8px 0;
+            text-decoration:none;
+            background:#00b4d8;
+            color:white;
+            padding:12px 18px;
+            border-radius:10px;
+            transition:0.3s;
+        }
+
+        .hero-texto a:hover{
+            background:#0077b6;
+            transform:scale(1.05);
+        }
+
+        .contenido{
+            padding:40px;
+        }
+
+        .cards{
+            display:flex;
+            gap:20px;
+            justify-content:center;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:300px;
+            background:white;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            padding:15px;
+            color:#0077b6;
+        }
+
+        .card p{
+            padding:0 15px 15px;
+        }
+
+        .card a{
+            display:block;
+            text-align:center;
+            background:#00b4d8;
+            color:white;
+            padding:12px;
+            text-decoration:none;
+        }
+
+        .card a:hover{
+            background:#0077b6;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:40px;
+            background:white;
+            box-shadow:0 0 15px rgba(0,0,0,0.15);
+        }
+
+        th, td{
+            padding:15px;
+            border:1px solid #ccc;
+            text-align:center;
+        }
+
+        th{
+            background:#00b4d8;
+            color:white;
+        }
+
+        tr:hover{
+            background:#caf0f8;
+        }
+
+        button{
+            background:#0077b6;
+            color:white;
+            border:none;
+            padding:10px 15px;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#023e8a;
+        }
+
+        .extras{
+            margin-top:50px;
+            text-align:center;
+        }
+
+        .extras a{
+            display:inline-block;
+            margin:10px;
+            padding:15px 20px;
+            background:#4facfe;
+            color:white;
+            text-decoration:none;
+            border-radius:10px;
+            transition:0.3s;
+        }
+
+        .extras a:hover{
+            background:#0077b6;
+        }
+
+        footer{
+            margin-top:50px;
+            background:#0077b6;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <marquee><img src="perro3.jpg" height="350" width="350"><h1>Scrompy Visual</h1>
+    <p>La mejor optica en Coatzayork</p></marquee>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#tabla">Precios</a>
+</nav>
+
+<section class="hero" id="inicio">
+
+    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1200&auto=format&fit=crop" alt="Consultorio visual">
+
+    <div class="hero-texto">
+
+        <h2>Cuida tu visión</h2>
+
+        <p>
+            Te gusta el CP? en Scrompy Vision ofrecemos cuidado y protección para tu vista,
+            exámenes visuales completos y lentes modernos
+            para mejorar tu vista y que las chicas te volteen a ver 
+
+        <a href="https://maps.google.com" target="_blank">
+            📍 Ver Ubicación
+        </a>
+        
+
+        <a href="https://wa.me/529213355581" target="_blank">
+            💬 WhatsApp
+        </a>
+
+    </div>
+
+</section>
+
+<section class="contenido" id="servicios">
+
+    <h2 style="text-align:center; margin-bottom:30px;">
+        Nuestros Servicios
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?q=80&w=1200&auto=format&fit=crop">
+
+            <h3>Examen Visual</h3>
+
+            <p>
+                Diagnóstico completo para detectar problemas
+                de visión y salud ocular.
+            </p>
+
+            <a href="https://es.wikipedia.org/wiki/Oftalmolog%C3%ADa" target="_blank">
+                Más información
+            </a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=1200&auto=format&fit=crop">
+
+            <h3>Lentes Graduados</h3>
+
+            <p>
+                Diseños modernos y cómodos para todas las edades.
+            </p>
+
+            <a href="https://www.essilor.com/" target="_blank">
+                Ver catálogo
+            </a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?q=80&w=1200&auto=format&fit=crop">
+
+            <h3>Consulta Especializada</h3>
+
+            <p>
+                Atención personalizada con especialistas visuales.
+            </p>
+
+            <a href="https://www.who.int/es" target="_blank">
+                Información médica
+            </a>
+        </div>
+
+    </div>
+
+    <div id="tabla">
+
+        <h2 style="text-align:center; margin:40px 0 20px;">
+            Tabla Interactiva
+        </h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Servicio</th>
+                    <th>Duración</th>
+                    <th>Precio</th>
+                    <th>Seleccionar</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Examen Visual</td>
+                    <td>30 min</td>
+                    <td>$0 MXN</td>
+                    <td>
+                        <button onclick="mostrar('Examen Visual')">
+                            Elegir
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Lentes Graduados</td>
+                    <td>1 hora</td>
+                    <td>$1 MXN</td>
+                    <td>
+                        <button onclick="mostrar('Lentes Graduados')">
+                            Elegir
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Consulta Especializada</td>
+                    <td>45 min</td>
+                    <td>$gratis MXN</td>
+                    <td>
+                        <button onclick="mostrar('Consulta Especializada')">
+                            Elegir
+                        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</section>
+ 
+<footer id="contacto">
+    <h3>Scrompy Visual</h3>
+     <img src="perroempresariocafecoloreditionreimagination.jpg" height="200" width="200">
+    <img src="jeansu.jpg" height="125" width="200"><p>© 2026 Scrompy Visual - Tenemos licencias y esta marca registrada en el mercado, cualquier robo sera demandado con nuestro abogado</p>
+    <p>📍 Coatzacoalcos, Veracruz</p>
+    <p>📞 +52 921 335 5581</p>
+</footer>
+
+<script>
+    function mostrar(servicio){
+        alert("Has seleccionado: " + servicio);
+    }
+</script>
+
+</body>
+</html>
